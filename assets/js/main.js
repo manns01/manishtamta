@@ -213,6 +213,12 @@
     });
   }
 
+  /* ---- "Upcoming" badges hide themselves after their end date --- */
+  document.querySelectorAll(".tl-badge[data-until]").forEach(function (b) {
+    var end = new Date(b.getAttribute("data-until") + "T23:59:59");
+    if (!isNaN(end) && new Date() > end) b.remove();
+  });
+
   /* ---- footer year --------------------------------------------- */
   var yr = document.getElementById("year");
   if (yr) yr.textContent = new Date().getFullYear();
