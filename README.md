@@ -7,7 +7,6 @@ external requests are Google Fonts (Inter + Source Serif 4).
 ```
 ├── index.html            home: about · research (+ animations) · publications · contact
 ├── talks.html            talks, posters & schools
-├── cv.html               CV (+ PDF download)
 ├── collaborators.html    co-authors + world map
 ├── assets/
 │   ├── css/style.css     design system + layout (light / dark)
